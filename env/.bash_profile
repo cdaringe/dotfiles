@@ -5,3 +5,6 @@ export PATH="$PATH:/Users/cdieringer/.docker/bin"
 #!/bin/bash
 # shellcheck disable=SC1091
 . "$HOME"/.basher.sh
+
+# pi-clm global context-management steering
+export PI_CLM_STEERING="$HOME/.pi/agent/npm/node_modules/@lolipopshock/pi-clm/steering/house-brief.md"

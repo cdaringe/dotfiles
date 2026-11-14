@@ -1,5 +1,14 @@
 # General Coding Guidelines
 
+## Golden rules
+
+- Write tests, not too many, mostly integration
+- Lean on SOLID principles, but don't overengineer straightforward solutions
+- Keep scope small and complexity smaller
+
+During implementation, focus on the smallest change.
+Do not check and recheck or add superfluous testing strategies.
+
 ## Core coding principles
 
 - **Maximize expressions, minimize statements**.
