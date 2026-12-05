@@ -84,28 +84,6 @@ function parse(input: string): Result<Data, ParseError> {
 
 - Prefer `async/await` for readability over raw Promises.
 - Return `Promise<Result<T, E>>` for async operations that can fail.
-- Avoid mixing callbacks and promises.
-- Use `Promise.all` for parallel operations, not sequential awaits.
-
-## Utility Functions
-
-Build a toolkit of reusable functional utilities:
-- `pipe` / `flow` for function composition
-- `match` for pattern matching on discriminated unions
-- `partition` to split arrays by predicate
-- `groupBy` to organize collections
-- `unwrap` helpers for Result/Option types
-
-## Data Modeling
-
-```typescript
-// Model your domain precisely
-type UserId = string & { readonly kind: 'UserId' }
-type Email = string & { readonly kind: 'Email' }
-
-// Impossible to mix up
-function sendEmail(userId: UserId, email: Email): void
-```
 
 ## Function Signatures
 
@@ -140,7 +118,8 @@ function createUser(id: string, email: string, role: string, metadata: object) /
 - Prefer smaller, testable modules. In contrast to some popular programming opinions, large LOC count per module should be considered candidate for a refactor into a module. 500 LOC or more is a strong signal to modularize.
 - Group related modules into folders.
 - If the project can be formatted (using prettier, eslint --fix, deno fmt, etc), after you make changes run the formatter. It is common that the formatter is tricky to invoke. Learn how to do it and load it into your project local context when executing.
-- On comment usage: use comments over codeblocks that are nuanced or a bit complex. For functions that are already clearly semantic in nature (which you strict to write), do not add frivolous comments. Ask "is this block of work verb self descriptive?". If yes, don't add a comment. If the code block or function under scrutiny is not self descriptive OR has interesting behavior or reasons for existing, do add a concise descriptive comment.
+- Use comments on nuanced or complex code. For functions that are already clearly semantic in nature, do NOT add frivolous comments. Ask "is this block of work verb self descriptive?". If yes no comment. If not self descriptive, do add a concise descriptive comment.
+- `/**` MUST ALWAYS be followed by `\n` and JSDoc compatible.
 
 
 ## AVOID THESE PATTERNS
