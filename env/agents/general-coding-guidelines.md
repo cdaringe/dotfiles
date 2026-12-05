@@ -5,9 +5,8 @@
 - Write tests, not too many, mostly integration
 - Lean on SOLID principles, but don't overengineer straightforward solutions
 - Keep scope small and complexity smaller
-
-During implementation, focus on the smallest change.
-Do not check and recheck or add superfluous testing strategies.
+- Follow the OCaml strategy of modules centered around a type `t`, and compose things together.
+- Minimize changes/diffs
 
 ## Core coding principles
 
