@@ -16,3 +16,4 @@ See [./general-coding-guidelines.md](general-coding-guidelines.md)
 
 - TypeScript: [./typescript-coding-guidelines.md](typescript-coding-guidelines.md)
 - Rust: [./rust-coding-guidelines.md](rust-coding-guidelines.md)
+- Python: Avoid using it.
