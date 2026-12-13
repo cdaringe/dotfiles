@@ -1,4 +1,5 @@
-- Read ./code.md for coding tasks
+- For coding tasks, read `~/agents/code.md`.
+- Prefer `rg` for text and `rg --files` for file discovery.
 - Write concisely, follow ASD-STE100
 
 Browser Guidelines:
